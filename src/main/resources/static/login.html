@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Login</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial;
+        }
+
+        body{
+            background:#081b33;
+            height:100vh;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+
+        .box{
+
+            width:400px;
+
+            background:white;
+
+            padding:40px;
+
+            border-radius:10px;
+        }
+
+
+        h1{
+            text-align:center;
+            margin-bottom:30px;
+            color:#081b33;
+        }
+
+
+        input{
+
+            width:100%;
+
+            padding:15px;
+
+            margin-bottom:20px;
+
+            border:1px solid gray;
+
+            border-radius:5px;
+
+        }
+
+
+        button{
+
+            width:100%;
+
+            padding:15px;
+
+            background:#ff7a00;
+
+            color:white;
+
+            border:none;
+
+            border-radius:5px;
+
+            cursor:pointer;
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+
+
+<div class="box">
+
+
+    <h1>MVI Login</h1>
+
+
+    <input
+            id="email"
+            placeholder="Email"
+    >
+
+
+    <input
+            id="password"
+            type="password"
+            placeholder="Password"
+    >
+
+
+    <button onclick="login()">
+
+        Login
+
+    </button>
+
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
